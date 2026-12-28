@@ -31,7 +31,8 @@ The Daily Sales Dashboard is an interactive Power BI project developed to monito
 To provide a clear overview of daily sales performance across 6 plants, identify performance gaps, monitor target achievement, and support data-driven business decisions.
 
 ## Dashboard Preview
-![Daily Sales Dashboard](Dashboard.png)
+<img width="1597" height="921" alt="image" src="https://github.com/user-attachments/assets/91713cef-3e30-46bd-9ab0-2f2a1b6a6fb4" />
+
 
 ## Project Scope
 This dashboard helps management monitor sales performance, compare actual sales against targets, and identify improvement opportunities across departments and shifts.
